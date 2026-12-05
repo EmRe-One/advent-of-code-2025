@@ -1,6 +1,6 @@
 ![Kotlin](https://img.shields.io/badge/Kotlin-grey?logo=Kotlin&style=for-the-badge)
-![](https://img.shields.io/badge/📅%20days-10-005060?style=for-the-badge)
-![](https://img.shields.io/badge/⭐%20stars-18-005060?style=for-the-badge)
+![](https://img.shields.io/badge/📅%20days-12-005060?style=for-the-badge)
+![](https://img.shields.io/badge/⭐%20stars-24-005060?style=for-the-badge)
 
 # Advent-of-Code 2025
 
